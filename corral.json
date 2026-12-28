@@ -2,7 +2,7 @@
   "deps": [
     {
       "locator": "github.com/ponylang/peg.git",
-      "version": "0.3.0"
+      "version": "d85755cb21961ced81860695475c8cb004b52619"
     }
   ],
   "info": {}
